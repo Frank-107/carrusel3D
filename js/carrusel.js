@@ -7,10 +7,16 @@ var imagenes = [
     "img/5.jpg"
 ]
 
-document.getElementById("atras").addEventListener("click", () =>{
+var i =2;
+document.getElementById("siguiente").addEventListener("click", () =>{
     if(i<4){
         i++;
+        document.getElementById("imagen").setAttribute("src", imagenes[i])
     }
 })
-let btn_atras = document.getElementById("btn_atras");
-let btn_siguiente = document.getElementsById("btn_siguiente");
+document.getElementById("atras").addEventListener("click", () =>{
+    if(i>0){
+        i--;
+        document.getElementById("imagen").setAttribute("src", imagenes[i])
+    }
+})
